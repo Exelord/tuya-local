@@ -17,6 +17,9 @@ products:
   - id: v8eojmxqqkjihmj8
     manufacturer: Andersson
     model: DHF-20
+  - id: qauumwl4gdyaf7xg
+    manufacturer: Pro Breeze
+    model: OmniDry 40L
 entities:
   - entity: humidifier
     class: dehumidifier
